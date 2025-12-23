@@ -1,0 +1,75 @@
+# -----------------------
+# Python
+# -----------------------
+__pycache__/
+*.py[cod]
+*.pyo
+*.pyd
+*.so
+
+# -----------------------
+# Virtual Environments
+# -----------------------
+venv/
+.venv/
+env/
+ENV/
+detectron2_env/
+
+# -----------------------
+# Environment Variables
+# -----------------------
+.env
+.env.*
+*.env
+
+# -----------------------
+# Logs
+# -----------------------
+*.log
+
+# -----------------------
+# Database
+# -----------------------
+*.sqlite3
+*.db
+
+# -----------------------
+# OS Files
+# -----------------------
+.DS_Store
+Thumbs.db
+
+# -----------------------
+# VS Code
+# -----------------------
+.vscode/
+!.vscode/settings.json
+!.vscode/extensions.json
+
+# -----------------------
+# Uploads / Generated Files
+# -----------------------
+uploads/
+tmp/
+temp/
+
+# -----------------------
+# ML Artifacts
+# -----------------------
+*.pkl
+*.joblib
+mlruns/
+models/
+
+# -----------------------
+# Tests / Coverage
+# -----------------------
+.coverage
+htmlcov/
+.pytest_cache/
+
+# -----------------------
+# Migrations (if using Alembic later)
+# -----------------------
+alembic/versions/*.pyc
